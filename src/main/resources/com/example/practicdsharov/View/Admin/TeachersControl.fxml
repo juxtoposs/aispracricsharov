@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="960.0" prefWidth="807.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.practicdsharov.Controller.Admin.TeachersController">
+   <children>
+      <TableView fx:id="teacherlist_table" focusTraversable="false" layoutY="87.0" prefHeight="313.0" prefWidth="807.0">
+        <columns>
+          <TableColumn fx:id="teacherslist_id" prefWidth="76.0" text="ID" />
+          <TableColumn fx:id="teacherslist_firstname" prefWidth="180.0" text="First name" />
+            <TableColumn fx:id="teacherslist_lastname" prefWidth="175.0" text="Last name" />
+            <TableColumn fx:id="teacherslist_email" prefWidth="261.0" text="Email" />
+            <TableColumn fx:id="teachers_listbirthdate" prefWidth="114.0" text="Date of birth" />
+        </columns>
+      </TableView>
+      <Label alignment="CENTER" layoutX="4.0" layoutY="10.0" prefHeight="17.0" prefWidth="807.0" text="Management of teaching staff">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+      <Button fx:id="teacherslist_addteacherBtn" focusTraversable="false" layoutX="226.0" layoutY="421.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="165.0" text="Add a teacher" />
+      <TableView fx:id="subjectslist_table" focusTraversable="false" layoutY="501.0" prefHeight="238.0" prefWidth="807.0">
+         <columns>
+            <TableColumn fx:id="subjectslist_id" prefWidth="76.0" text="ID" />
+            <TableColumn fx:id="subjectslist_sname" prefWidth="219.0" text="Subject name" />
+            <TableColumn fx:id="subjectslist_firstname" prefWidth="254.0" text="First name" />
+            <TableColumn fx:id="subjectslist_lastname" prefWidth="257.0" text="Last name" />
+         </columns>
+      </TableView>
+      <Label alignment="CENTER" layoutY="47.0" prefHeight="17.0" prefWidth="807.0" text="List of lecturers">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="teacherslist_removeteacherBtn" focusTraversable="false" layoutX="404.0" layoutY="421.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="165.0" text="Remove teacher" />
+      <Label alignment="CENTER" layoutX="1.0" layoutY="460.0" prefHeight="17.0" prefWidth="807.0" text="List of subjects taught">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="subjectslist_addBtn" focusTraversable="false" layoutX="226.0" layoutY="761.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="181.0" text="Add a teacher to a subject" />
+      <Button fx:id="subjectslist_removeBtn" focusTraversable="false" layoutX="420.0" layoutY="761.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="215.0" text="Remove a teacher from a subject" />
+   </children>
+</AnchorPane>
